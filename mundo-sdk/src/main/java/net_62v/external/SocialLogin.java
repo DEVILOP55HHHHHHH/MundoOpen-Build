@@ -213,7 +213,8 @@ public final class SocialLogin {
         deliver(null, provider, result);
     }
 
-    static void deliver(Context context, final Provider provider, final Result result) {
+    /** Persists the result and delivers it to the registered callback (if any). */
+    public static void deliver(Context context, final Provider provider, final Result result) {
         OAuthPrefs.saveResult(context, provider, result);
         final Callback cb = CALLBACKS.remove(provider);
         if (cb == null) return;
