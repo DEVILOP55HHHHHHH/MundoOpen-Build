@@ -48,16 +48,6 @@
 - Added net_62v.external.PanelConnector (activation/heartbeat vs f-bx.in panel;
   no remote command execution) + INTERNET perm in module manifest.
 
-- 2026-12-21: Google login made working with the user-supplied **Desktop/Installed**
-  OAuth client (`http://localhost` redirect). `OAuthEngine` now binds a one-shot
-  loopback HTTP server on 127.0.0.1:free-port and uses `http://localhost:<port>` as
-  the redirect; the browser callback is forwarded to the same state/P code exchange.
-  `GoogleLogin.configure(ctx,id,secret,redirectUri)` overload added for web clients.
-  Demo auto-loads credentials from `assets/google_oauth.json`; this file is gitignored
-  and injected by the GitHub Actions workflow from repo variables
-  `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` (push protection blocks literals in git).
-  CI build succeeded (run 50800599547); AAR + APK in `/workspace/mundo-social-login-artifact`.
-
 ## Next
 - If user wants: decode the binary manifest more precisely, or reverse the native
   `.so` (requires ghidra/radare2 on a Linux host). Decompiled source is reference —
