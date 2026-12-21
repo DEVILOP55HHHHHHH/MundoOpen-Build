@@ -1,4 +1,4 @@
-name: Build MundoOpen (mundo-release.aar)
+name: Build MundoOpen (AAR + Social Login demo)
 
 on:
   workflow_dispatch:
@@ -31,28 +31,35 @@ jobs:
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager --install "platforms;android-34" "build-tools;34.0.0"
 
-      - name: Build release AAR
+      - name: Build release AAR and login demo APK
         run: |
           chmod +x gradlew
-          ./gradlew assembleRelease --no-daemon --stacktrace
+          ./gradlew :mundo-sdk:assembleRelease :login-demo:assembleDebug --no-daemon --stacktrace
           echo "=== AAR output ==="
           ls -la mundo-sdk/build/outputs/aar/
+          echo "=== APK output ==="
+          ls -la login-demo/build/outputs/apk/debug/
 
-      - name: Upload AAR artifact
+      - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: mundo-release-aar
-          path: mundo-sdk/build/outputs/aar/*.aar
+          name: mundo-social-login-artifacts
+          path: |
+            mundo-sdk/build/outputs/aar/*.aar
+            login-demo/build/outputs/apk/debug/*.apk
           if-no-files-found: error
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: mundo-release
-          name: MundoOpen — mundo-release.aar
+          tag_name: mundo-social-login
+          name: MundoOpen — AAR + Social Login demo
           body: |
             Auto-built from source with GitHub Actions (JDK 17 / AGP 8.5.2 / compileSdk 34).
-            The AAR includes the patched classes.jar, PanelConnector and libxdfw8yegr.so.
-          files: mundo-sdk/build/outputs/aar/*.aar
+            AAR: patched classes.jar, PanelConnector, Google/X OAuth and Facebook SDK login, libxdfw8yegr.so.
+            APK: login-demo harness with Google / X / Facebook sign-in buttons.
+          files: |
+            mundo-sdk/build/outputs/aar/*.aar
+            login-demo/build/outputs/apk/debug/*.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

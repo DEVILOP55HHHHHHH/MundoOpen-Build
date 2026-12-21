@@ -85,6 +85,35 @@
             </intent-filter>
         </activity-alias>
 
+        <!-- Google + X (Twitter) OAuth 2.0 Authorization Code + PKCE callbacks -->
+        <activity
+            android:name="net_62v.external.internal.OAuthRedirectActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="google"
+                    android:scheme="${applicationId}.mundoauth" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="twitter"
+                    android:scheme="${applicationId}.mundoauth" />
+            </intent-filter>
+        </activity>
+
         <activity
             android:name="top.bienvenido.mundo.manifest.MundoSplashLauncher"
             android:exported="false"

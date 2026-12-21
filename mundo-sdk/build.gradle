@@ -22,6 +22,11 @@ dependencies {
     implementation files('libs/classes.jar')
     compileOnly files('libs/classes.jar')
     implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.24'
+
+    // Facebook's official SDK: unlike Google/X it is the only dependable native
+    // Facebook Login path (Meta rejects arbitrary custom-scheme redirects).
+    // Exposed with `api` so its manifest/classes reach consuming apps too.
+    api 'com.facebook.android:facebook-login:19.1.0'
 }
 
 // Guarantee the release AAR lands at build/outputs/aar/mundo-release.aar
