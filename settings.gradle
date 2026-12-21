@@ -14,4 +14,3 @@ dependencyResolutionManagement {
 }
 rootProject.name = "MundoOpen"
 include ':mundo-sdk'
-include ':login-demo'
