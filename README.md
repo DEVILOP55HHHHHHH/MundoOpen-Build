@@ -1,5 +1,10 @@
 # MundoOpen — mundo-release1.aar, reconstructed
 
+> **Social login (new):** Google, X (Twitter) and Facebook sign-in are included
+> in the SDK plus a `login-demo` app that exercises all three flows. See
+> [docs/SOCIAL_LOGIN.md](docs/SOCIAL_LOGIN.md) for the provider setup steps.
+
+
 An Android library module that **builds identically to `mundo-release1.aar`**
 (from `~/blackbox` / `/storage/emulated/0/blackbox`) while carrying the complete
 decompiled source as reading reference.
@@ -47,6 +52,16 @@ PanelConnector.heartbeat(context, "AKSHIT001", pkg, deviceId); // keep-alive
 - Synchronous network I/O → run off the UI thread. Needs `INTERNET` perm (already in manifest).
 - Scope: this deliberately does NOT execute any server-supplied commands/tasks;
   remote execution is intentionally not wired up.
+
+## Social login (added)
+Google + X (Twitter) OAuth 2.0 Authorization Code + PKCE are implemented as real
+compiled classes (`net_62v.external.SocialLogin`, `GoogleLogin`, `TwitterLogin`) with
+a browser callback activity in the manifest and a runnable `login-demo` app.
+Google uses a **loopback redirect** (`http://localhost:<port>`) so the bundled
+*Desktop / Installed* client works without whitelisting a custom scheme; the
+demo is pre-filled with that client's ID/secret. X / Twitter uses the declared
+`<applicationId>.mundoauth://twitter` custom scheme.
+See [docs/SOCIAL_LOGIN.md](docs/SOCIAL_LOGIN.md) for console setup and usage.
 
 ## What this library actually is
 
