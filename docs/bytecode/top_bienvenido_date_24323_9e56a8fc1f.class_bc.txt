@@ -1,0 +1,66 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.我对这你彪子小后妈就是一顿乱操操得血肉模糊后被我一套武士刀连招带走在你妈火化前先砍掉头颅使你妈死不得安宁最后一颗大伊万瞄准坐在你妈丧礼前的一家亲你妈顺势带着你全家下地狱 extends top.bienvenido.mundo.blockade.sm.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰 {
+  public top.bienvenido.date_24323.我对这你彪子小后妈就是一顿乱操操得血肉模糊后被我一套武士刀连招带走在你妈火化前先砍掉头颅使你妈死不得安宁最后一颗大伊万瞄准坐在你妈丧礼前的一家亲你妈顺势带着你全家下地狱();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method top/bienvenido/mundo/blockade/sm/狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰."<init>":()V
+       4: return
+
+  public static final int 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(android.content.Intent, top.bienvenido.date_24323.f0);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getstatic     #19                 // Field top/bienvenido/date_24323/f4.你爹我一顿暴打揍的你瞎妈的子宫打成稀巴烂浆糊然后把你蠢妈的肠子都拉出来做成美味可口的香肠大发慈悲喂给路边的那些流浪汉吃:Ljava/lang/String;
+       5: invokeinterface #25,  3           // InterfaceMethod top/bienvenido/date_24323/f0.要不要把你妈卵子扣出来给你做寿司吃:(Landroid/content/Intent;Ljava/lang/String;)I
+      10: ireturn
+
+  public static final void 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(android.content.Intent);
+    Code:
+       0: getstatic     #32                 // Field top/bienvenido/date_24323/e4.你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机:Ltop/bienvenido/date_24323/e4;
+       3: aload_0
+       4: invokedynamic #50,  0             // InvokeDynamic #0:invoke:(Landroid/content/Intent;)Lkotlin/jvm/functions/Function1;
+       9: invokevirtual #55                 // Method top/bienvenido/date_24323/j4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+      12: pop
+      13: return
+
+  public final java.lang.Object 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object, java.lang.reflect.Method, java.lang.Object[]);
+    Code:
+       0: getstatic     #59                 // Field top/bienvenido/date_24323/f4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Z
+       3: ifeq          61
+       6: aload_3
+       7: ldc           #61                 // class android/content/Intent
+       9: invokestatic  #66                 // Method top/bienvenido/date_24323/d2.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:([Ljava/lang/Object;Ljava/lang/Class;)Ljava/lang/Object;
+      12: checkcast     #61                 // class android/content/Intent
+      15: dup
+      16: astore        4
+      18: ifnull        61
+      21: aload         4
+      23: invokevirtual #70                 // Method android/content/Intent.getPackage:()Ljava/lang/String;
+      26: ifnonnull     37
+      29: aload         4
+      31: invokevirtual #74                 // Method android/content/Intent.getComponent:()Landroid/content/ComponentName;
+      34: ifnull        61
+      37: aload         4
+      39: getstatic     #79                 // Field top/bienvenido/date_24323/你真是弱智得恰到好处正如你黑人野爹操你妈的时候你妈高潮叫得音律十足.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ljava/util/concurrent/ExecutorService;
+      42: pop
+      43: invokedynamic #87,  0             // InvokeDynamic #1:run:(Landroid/content/Intent;)Ljava/lang/Runnable;
+      48: getstatic     #89                 // Field top/bienvenido/date_24323/你真是弱智得恰到好处正如你黑人野爹操你妈的时候你妈高潮叫得音律十足.要不要把你妈卵子扣出来给你做寿司吃:Ljava/util/concurrent/ExecutorService;
+      51: swap
+      52: invokeinterface #95,  2           // InterfaceMethod java/util/concurrent/Executor.execute:(Ljava/lang/Runnable;)V
+      57: goto          61
+      60: pop
+      61: aload_0
+      62: aload_1
+      63: aload_2
+      64: aload_3
+      65: invokespecial #105                // Method top/bienvenido/mundo/blockade/sm/狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Ljava/lang/Object;Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/Object;
+      68: areturn
+    Exception table:
+       from    to  target type
+           0     3    60   Class java/lang/Exception
+           6    15    60   Class java/lang/Exception
+          21    26    60   Class java/lang/Exception
+          29    34    60   Class java/lang/Exception
+          37    42    60   Class java/lang/Exception
+          43    60    60   Class java/lang/Exception
+}

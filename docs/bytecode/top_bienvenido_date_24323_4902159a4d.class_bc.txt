@@ -1,0 +1,19 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.我点燃一枚子母雷扔进你吗下体你妈瞬间化为废墟你还一边舔着你妈血肉模糊的鱼雷比一边喃喃道入口即化纵想丝滑 extends android.content.IntentFilter {
+  public final top.bienvenido.date_24323.t8 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰;
+
+  public final java.lang.String 要不要把你妈卵子扣出来给你做寿司吃;
+
+  public top.bienvenido.date_24323.我点燃一枚子母雷扔进你吗下体你妈瞬间化为废墟你还一边舔着你妈血肉模糊的鱼雷比一边喃喃道入口即化纵想丝滑(android.content.IntentFilter, top.bienvenido.date_24323.t8, java.lang.String);
+    Code:
+       0: aload_0
+       1: dup
+       2: dup
+       3: aload_1
+       4: invokespecial #16                 // Method android/content/IntentFilter."<init>":(Landroid/content/IntentFilter;)V
+       7: aload_2
+       8: putfield      #18                 // Field 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/t8;
+      11: aload_3
+      12: putfield      #20                 // Field 要不要把你妈卵子扣出来给你做寿司吃:Ljava/lang/String;
+      15: return
+}

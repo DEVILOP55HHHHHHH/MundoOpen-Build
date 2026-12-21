@@ -1,0 +1,48 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.我一拳把你个造谣智障砸进你婊子妈屁眼子里幻化成屎你妈这吃屎的废物还以为你爹我学会了复制神功复制出一坨屎给她吃呢 extends top.bienvenido.date_24323.d2 {
+  public top.bienvenido.date_24323.我一拳把你个造谣智障砸进你婊子妈屁眼子里幻化成屎你妈这吃屎的废物还以为你爹我学会了复制神功复制出一坨屎给她吃呢();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method top/bienvenido/date_24323/d2."<init>":()V
+       4: return
+
+  public static final kotlin.Unit 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object[], top.bienvenido.date_24323.b0);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: aaload
+       3: checkcast     #15                 // class android/os/IInterface
+       6: dup
+       7: astore_2
+       8: ifnull        21
+      11: aload_2
+      12: invokeinterface #19,  1           // InterfaceMethod android/os/IInterface.asBinder:()Landroid/os/IBinder;
+      17: astore_2
+      18: goto          23
+      21: aconst_null
+      22: astore_2
+      23: aload_1
+      24: aload_2
+      25: aload_0
+      26: dup
+      27: iconst_1
+      28: aaload
+      29: checkcast     #23                 // class java/lang/String
+      32: astore_0
+      33: iconst_2
+      34: aaload
+      35: checkcast     #25                 // class "[Ljava/lang/String;"
+      38: aload_0
+      39: swap
+      40: invokeinterface #31,  4           // InterfaceMethod top/bienvenido/date_24323/b0.要不要把你妈卵子扣出来给你做寿司吃:(Landroid/os/IBinder;Ljava/lang/String;[Ljava/lang/String;)V
+      45: getstatic     #37                 // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+      48: areturn
+
+  public final java.lang.Object 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object, java.lang.reflect.Method, java.lang.Object[]);
+    Code:
+       0: getstatic     #44                 // Field top/bienvenido/date_24323/o3.你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机:Ltop/bienvenido/date_24323/o3;
+       3: aload_3
+       4: invokedynamic #62,  0             // InvokeDynamic #0:invoke:([Ljava/lang/Object;)Lkotlin/jvm/functions/Function1;
+       9: invokevirtual #67                 // Method top/bienvenido/date_24323/j4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+      12: areturn
+}

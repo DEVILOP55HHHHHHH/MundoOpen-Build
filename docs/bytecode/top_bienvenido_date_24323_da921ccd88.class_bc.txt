@@ -1,0 +1,24 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.要是有癫痫可以不用讲话也最好少玩游戏病那么重了还熬夜打排位是准备早点去见阎王爷和您亲妈野妈欢聚一堂您这操作技术我也实在感佩我着实担心你爸外遇不够多几场排位下来您不计其数的野妈也死得够呛 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1 {
+  public top.bienvenido.date_24323.要是有癫痫可以不用讲话也最好少玩游戏病那么重了还熬夜打排位是准备早点去见阎王爷和您亲妈野妈欢聚一堂您这操作技术我也实在感佩我着实担心你爸外遇不够多几场排位下来您不计其数的野妈也死得够呛();
+    Code:
+       0: aload_0
+       1: iconst_1
+       2: aconst_null
+       3: ldc           #13                 // class top/bienvenido/date_24323/q1
+       5: ldc           #15                 // String returnThisFunction
+       7: ldc           #17                 // String returnThisFunction(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+       9: iconst_1
+      10: invokespecial #20                 // Method kotlin/jvm/internal/FunctionReferenceImpl."<init>":(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+      13: return
+
+  public final java.lang.Object invoke(java.lang.Object);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #24                 // class "[Ljava/lang/Object;"
+       5: pop
+       6: getfield      #28                 // Field kotlin/jvm/internal/FunctionReferenceImpl.receiver:Ljava/lang/Object;
+       9: checkcast     #30                 // class java/util/Map
+      12: areturn
+}

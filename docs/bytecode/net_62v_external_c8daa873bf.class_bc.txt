@@ -1,0 +1,13 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class net_62v.external.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰 {
+  public final net_62v.external.IMundoProcessCallback 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰;
+
+  public net_62v.external.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(net_62v.external.IMundoProcessCallback);
+    Code:
+       0: aload_0
+       1: dup
+       2: aload_1
+       3: putfield      #15                 // Field 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Lnet_62v/external/IMundoProcessCallback;
+       6: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       9: return
+}

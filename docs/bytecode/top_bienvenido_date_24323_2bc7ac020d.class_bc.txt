@@ -1,0 +1,55 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.你梅毒婊子妈给我开着装甲车碾成一滩烂泥竟然组合成了一副精美无比的拼图拼好后上面写着13个大字欢迎你陪你妈来阴间卖逼 extends top.bienvenido.date_24323.d2 {
+  public top.bienvenido.date_24323.你梅毒婊子妈给我开着装甲车碾成一滩烂泥竟然组合成了一副精美无比的拼图拼好后上面写着13个大字欢迎你陪你妈来阴间卖逼();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method top/bienvenido/date_24323/d2."<init>":()V
+       4: return
+
+  public static final java.lang.String[] 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object, top.bienvenido.date_24323.p0);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: checkcast     #15                 // class "[I"
+       5: invokeinterface #20,  2           // InterfaceMethod top/bienvenido/date_24323/p0.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:([I)[Ljava/lang/String;
+      10: areturn
+
+  public final java.lang.Object 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object, java.lang.reflect.Method, java.lang.Object[]);
+    Code:
+       0: aload_3
+       1: iconst_0
+       2: aaload
+       3: astore_0
+       4: getstatic     #26                 // Field top/bienvenido/date_24323/f4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Z
+       7: ifeq          48
+      10: aload_0
+      11: instanceof    #15                 // class "[I"
+      14: ifeq          48
+      17: getstatic     #32                 // Field top/bienvenido/date_24323/e5.你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机:Ltop/bienvenido/date_24323/e5;
+      20: aload_0
+      21: invokedynamic #50,  0             // InvokeDynamic #0:invoke:(Ljava/lang/Object;)Lkotlin/jvm/functions/Function1;
+      26: invokevirtual #55                 // Method top/bienvenido/date_24323/j4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+      29: checkcast     #57                 // class "[Ljava/lang/String;"
+      32: dup
+      33: astore_0
+      34: ifnull        48
+      37: aload_0
+      38: arraylength
+      39: ifne          45
+      42: goto          48
+      45: aload_0
+      46: areturn
+      47: pop
+      48: aload_2
+      49: aload_1
+      50: aload_3
+      51: invokevirtual #68                 // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      54: areturn
+    Exception table:
+       from    to  target type
+           0     3    47   Class java/lang/Exception
+           4     7    47   Class java/lang/Exception
+          10    14    47   Class java/lang/Exception
+          17    32    47   Class java/lang/Exception
+          37    39    47   Class java/lang/Exception
+}

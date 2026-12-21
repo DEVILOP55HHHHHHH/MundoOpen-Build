@@ -1,0 +1,56 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.爷半夜挖开你妈的棺材拿出手机扫描二维码扫你妈身上的尸斑成功解锁一辆共享单车证明你妈在阴间也还是万人骑 extends top.bienvenido.date_24323.d2 {
+  public top.bienvenido.date_24323.爷半夜挖开你妈的棺材拿出手机扫描二维码扫你妈身上的尸斑成功解锁一辆共享单车证明你妈在阴间也还是万人骑();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method top/bienvenido/date_24323/d2."<init>":()V
+       4: return
+
+  public static final kotlin.Unit 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object[], top.bienvenido.date_24323.b0);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: aaload
+       3: checkcast     #15                 // class android/os/IInterface
+       6: dup
+       7: astore_2
+       8: ifnull        21
+      11: aload_2
+      12: invokeinterface #19,  1           // InterfaceMethod android/os/IInterface.asBinder:()Landroid/os/IBinder;
+      17: astore_2
+      18: goto          23
+      21: aconst_null
+      22: astore_2
+      23: aload_0
+      24: dup
+      25: iconst_1
+      26: aaload
+      27: checkcast     #23                 // class android/accounts/Account
+      30: astore_0
+      31: iconst_2
+      32: aaload
+      33: dup
+      34: astore_3
+      35: ifnull        46
+      38: aload_3
+      39: invokevirtual #29                 // Method java/lang/Object.toString:()Ljava/lang/String;
+      42: astore_3
+      43: goto          48
+      46: aconst_null
+      47: astore_3
+      48: aload_1
+      49: aload_2
+      50: aload_0
+      51: aload_3
+      52: invokeinterface #36,  4           // InterfaceMethod top/bienvenido/date_24323/b0.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Landroid/os/IBinder;Landroid/accounts/Account;Ljava/lang/String;)V
+      57: getstatic     #42                 // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+      60: areturn
+
+  public final java.lang.Object 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object, java.lang.reflect.Method, java.lang.Object[]);
+    Code:
+       0: getstatic     #49                 // Field top/bienvenido/date_24323/o3.你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机:Ltop/bienvenido/date_24323/o3;
+       3: aload_3
+       4: invokedynamic #67,  0             // InvokeDynamic #0:invoke:([Ljava/lang/Object;)Lkotlin/jvm/functions/Function1;
+       9: invokevirtual #72                 // Method top/bienvenido/date_24323/j4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+      12: areturn
+}

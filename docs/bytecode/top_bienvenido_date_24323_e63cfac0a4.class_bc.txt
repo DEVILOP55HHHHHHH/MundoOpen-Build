@@ -1,0 +1,304 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public abstract class top.bienvenido.date_24323.父母们悬挂树木从尸体中养猪让灵车漂浮跳过坟墓螺旋爆炸砂纸打磨棺材冲浪火烧用尸体泡茶将米与骨灰混合在祖坟前唱歌以及埋葬聚会葬礼庆典骨髓汤浇脑花棺材开花 {
+  public static final boolean 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰;
+
+  public static final boolean 要不要把你妈卵子扣出来给你做寿司吃;
+
+  public static final boolean 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈;
+
+  public static final boolean 你爹我一顿暴打揍的你瞎妈的子宫打成稀巴烂浆糊然后把你蠢妈的肠子都拉出来做成美味可口的香肠大发慈悲喂给路边的那些流浪汉吃;
+
+  public static final boolean 你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机;
+
+  public static final boolean 你不知道你妈张个大嘴劈个小腿下面还流着咸盐水吗弟弟;
+
+  public static final boolean 你妈在万人广场卖逼你废物爹不仅不阻止反而跟你妈一起跟天下人民普天同庆你每晚草你妈生龙活虎你妈疼的呲牙咧嘴你妈逼上的阴齿都满足不了你这杂种的狂野性需求啊草你妈;
+
+  public static final boolean 虽然不是同一时间但是是同一个你妈你爹我再次挑战一把吃阴第;
+
+  public static final boolean 老子实在看不过你妈的脑残狗逼样子直接把你妈用5毛钱卖到埃塞俄比亚国家大妓院请那些非洲部落小喽啰来享受你妈逼的黑阴逼;
+
+  public static final boolean 孙立军禁播你妈下体乃是正义之举此举引得无数爱国人士冲进你妈下体一顿打砸从此你妈卖逼也没用好口碑了;
+
+  public static final boolean 用搅拌机把你妈的阴扩一下;
+
+  public static final boolean 我空降你爹葬礼用你妈子宫弹奏一曲dj版求佛为你爹亡灵超度;
+
+  public static final boolean 老子可是出了名的中国好舌头当年老子一舌头舔你妈的俩奶子舔完奶子再舔阴蒂把你妈调教像条母狗一样的乖你妈还自愿让老子每天肏哥的鸡巴肏的让你妈每天都跟活在天堂一样;
+
+  public static final boolean 我在操你妈的同时给你妈的下体画了一幅清明上河图这使得你妈的卖逼事业在文学界也有了一定的名气你婊子妈让自己的逼沾上了文学的气息以后嫖客操你妈时还能增长文化;
+
+  public static final boolean 说话不过脑子直接从您屁眼里崩出来;
+
+  public static final boolean 肏你妈小屄崽子你真没见过黑社会哈肏你妈的敢不敢跟我比划比划肏你妈肏你妈敢不敢比划什么叫做黑手肏你妈的你;
+
+  public static final boolean 爷半夜挖开你妈的棺材拿出手机扫描二维码扫你妈身上的尸斑成功解锁一辆共享单车证明你妈在阴间也还是万人骑;
+
+  public static final boolean 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(top.bienvenido.date_24323.u2, java.lang.String);
+    Code:
+       0: aload_0
+       1: aconst_null
+       2: astore_0
+       3: iconst_2
+       4: anewarray     #7                  // class java/lang/Object
+       7: dup
+       8: dup
+       9: astore_2
+      10: iconst_0
+      11: aload_1
+      12: aastore
+      13: ldc           #28                 // String
+      15: iconst_1
+      16: swap
+      17: aastore
+      18: aload_0
+      19: aload_2
+      20: invokevirtual #33                 // Method top/bienvenido/date_24323/u2.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      23: dup
+      24: astore_0
+      25: ifnull        40
+      28: aload_0
+      29: invokevirtual #37                 // Method java/lang/Object.toString:()Ljava/lang/String;
+      32: astore_0
+      33: goto          42
+      36: pop
+      37: goto          64
+      40: aconst_null
+      41: astore_0
+      42: aload_0
+      43: ifnull        60
+      46: aload_0
+      47: invokevirtual #45                 // Method java/lang/String.length:()I
+      50: ifne          56
+      53: goto          60
+      56: iconst_0
+      57: goto          61
+      60: iconst_1
+      61: iconst_1
+      62: ixor
+      63: ireturn
+      64: iconst_0
+      65: ireturn
+    Exception table:
+       from    to  target type
+           3     7    36   Class java/lang/Exception
+          10    23    36   Class java/lang/Exception
+          28    32    36   Class java/lang/Exception
+          46    50    36   Class java/lang/Exception
+
+  static {};
+    Code:
+       0: getstatic     #53                 // Field android/os/Build$VERSION.SDK_INT:I
+       3: dup
+       4: istore_0
+       5: bipush        22
+       7: if_icmplt     14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: putstatic     #55                 // Field 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Z
+      18: iload_0
+      19: bipush        23
+      21: if_icmplt     28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: putstatic     #57                 // Field 要不要把你妈卵子扣出来给你做寿司吃:Z
+      32: iload_0
+      33: bipush        24
+      35: if_icmplt     42
+      38: iconst_1
+      39: goto          43
+      42: iconst_0
+      43: putstatic     #59                 // Field 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈:Z
+      46: iload_0
+      47: bipush        25
+      49: if_icmplt     56
+      52: iconst_1
+      53: goto          57
+      56: iconst_0
+      57: putstatic     #61                 // Field 你爹我一顿暴打揍的你瞎妈的子宫打成稀巴烂浆糊然后把你蠢妈的肠子都拉出来做成美味可口的香肠大发慈悲喂给路边的那些流浪汉吃:Z
+      60: iload_0
+      61: bipush        26
+      63: if_icmplt     71
+      66: iconst_1
+      67: istore_1
+      68: goto          73
+      71: iconst_0
+      72: istore_1
+      73: iload_0
+      74: iload_1
+      75: putstatic     #63                 // Field 你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机:Z
+      78: bipush        28
+      80: if_icmplt     87
+      83: iconst_1
+      84: goto          88
+      87: iconst_0
+      88: putstatic     #65                 // Field 你不知道你妈张个大嘴劈个小腿下面还流着咸盐水吗弟弟:Z
+      91: iload_0
+      92: bipush        29
+      94: if_icmplt     101
+      97: iconst_1
+      98: goto          102
+     101: iconst_0
+     102: putstatic     #67                 // Field 你妈在万人广场卖逼你废物爹不仅不阻止反而跟你妈一起跟天下人民普天同庆你每晚草你妈生龙活虎你妈疼的呲牙咧嘴你妈逼上的阴齿都满足不了你这杂种的狂野性需求啊草你妈:Z
+     105: iload_0
+     106: bipush        30
+     108: if_icmplt     115
+     111: iconst_1
+     112: goto          116
+     115: iconst_0
+     116: putstatic     #69                 // Field 虽然不是同一时间但是是同一个你妈你爹我再次挑战一把吃阴第:Z
+     119: iload_0
+     120: bipush        31
+     122: if_icmplt     129
+     125: iconst_1
+     126: goto          130
+     129: iconst_0
+     130: putstatic     #71                 // Field 老子实在看不过你妈的脑残狗逼样子直接把你妈用5毛钱卖到埃塞俄比亚国家大妓院请那些非洲部落小喽啰来享受你妈逼的黑阴逼:Z
+     133: iload_0
+     134: bipush        33
+     136: if_icmplt     143
+     139: iconst_1
+     140: goto          144
+     143: iconst_0
+     144: putstatic     #73                 // Field 孙立军禁播你妈下体乃是正义之举此举引得无数爱国人士冲进你妈下体一顿打砸从此你妈卖逼也没用好口碑了:Z
+     147: iload_0
+     148: bipush        34
+     150: if_icmplt     157
+     153: iconst_1
+     154: goto          158
+     157: iconst_0
+     158: putstatic     #75                 // Field 用搅拌机把你妈的阴扩一下:Z
+     161: iload_0
+     162: bipush        35
+     164: if_icmplt     171
+     167: iconst_1
+     168: goto          172
+     171: iconst_0
+     172: putstatic     #77                 // Field 我空降你爹葬礼用你妈子宫弹奏一曲dj版求佛为你爹亡灵超度:Z
+     175: iload_0
+     176: bipush        36
+     178: if_icmplt     185
+     181: iconst_1
+     182: goto          186
+     185: iconst_0
+     186: putstatic     #79                 // Field 老子可是出了名的中国好舌头当年老子一舌头舔你妈的俩奶子舔完奶子再舔阴蒂把你妈调教像条母狗一样的乖你妈还自愿让老子每天肏哥的鸡巴肏的让你妈每天都跟活在天堂一样:Z
+     189: getstatic     #85                 // Field android/os/Build.TYPE:Ljava/lang/String;
+     192: astore_0
+     193: ldc           #87                 // String eng
+     195: aload_0
+     196: invokestatic  #93                 // Method kotlin/jvm/internal/Intrinsics.areEqual:(Ljava/lang/Object;Ljava/lang/Object;)Z
+     199: ifne          209
+     202: ldc           #95                 // String userdebug
+     204: aload_0
+     205: invokestatic  #93                 // Method kotlin/jvm/internal/Intrinsics.areEqual:(Ljava/lang/Object;Ljava/lang/Object;)Z
+     208: pop
+     209: ldc           #97                 // String android.os.SystemProperties
+     211: ldc           #99                 // String get
+     213: astore_0
+     214: iconst_2
+     215: anewarray     #101                // class java/lang/Class
+     218: dup
+     219: dup
+     220: astore_2
+     221: iconst_0
+     222: ldc           #41                 // class java/lang/String
+     224: aastore
+     225: iconst_1
+     226: ldc           #41                 // class java/lang/String
+     228: aastore
+     229: invokestatic  #105                // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+     232: aload_0
+     233: aload_2
+     234: invokevirtual #109                // Method java/lang/Class.getDeclaredMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+     237: dup
+     238: astore_0
+     239: iconst_1
+     240: invokevirtual #115                // Method java/lang/reflect/Method.setAccessible:(Z)V
+     243: new           #117                // class top/bienvenido/date_24323/q2
+     246: dup
+     247: astore_2
+     248: aload_0
+     249: invokespecial #121                // Method top/bienvenido/date_24323/q2."<init>":(Ljava/lang/reflect/Method;)V
+     252: goto          268
+     255: pop
+     256: getstatic     #124                // Field top/bienvenido/date_24323/u2.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/u2;
+     259: astore_2
+     260: goto          268
+     263: pop
+     264: getstatic     #124                // Field top/bienvenido/date_24323/u2.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/u2;
+     267: astore_2
+     268: aload_2
+     269: invokedynamic #142,  0            // InvokeDynamic #0:invoke:(Ltop/bienvenido/date_24323/u2;)Lkotlin/jvm/functions/Function1;
+     274: dup
+     275: astore_0
+     276: ldc           #144                // String ro.build.version.oplusrom
+     278: invokeinterface #148,  2          // InterfaceMethod kotlin/jvm/functions/Function1.invoke:(Ljava/lang/Object;)Ljava/lang/Object;
+     283: checkcast     #150                // class java/lang/Boolean
+     286: invokevirtual #154                // Method java/lang/Boolean.booleanValue:()Z
+     289: ifne          316
+     292: aload_0
+     293: ldc           #156                // String oplus.device.firstboot
+     295: invokeinterface #148,  2          // InterfaceMethod kotlin/jvm/functions/Function1.invoke:(Ljava/lang/Object;)Ljava/lang/Object;
+     300: checkcast     #150                // class java/lang/Boolean
+     303: invokevirtual #154                // Method java/lang/Boolean.booleanValue:()Z
+     306: ifeq          312
+     309: goto          316
+     312: iconst_0
+     313: goto          317
+     316: iconst_1
+     317: putstatic     #158                // Field 我在操你妈的同时给你妈的下体画了一幅清明上河图这使得你妈的卖逼事业在文学界也有了一定的名气你婊子妈让自己的逼沾上了文学的气息以后嫖客操你妈时还能增长文化:Z
+     320: iload_1
+     321: ifeq          346
+     324: aload_0
+     325: ldc           #160                // String ro.huawei.build.version.security_patch
+     327: invokeinterface #148,  2          // InterfaceMethod kotlin/jvm/functions/Function1.invoke:(Ljava/lang/Object;)Ljava/lang/Object;
+     332: checkcast     #150                // class java/lang/Boolean
+     335: invokevirtual #154                // Method java/lang/Boolean.booleanValue:()Z
+     338: ifeq          346
+     341: iconst_1
+     342: istore_1
+     343: goto          348
+     346: iconst_0
+     347: istore_1
+     348: aload_0
+     349: iload_1
+     350: putstatic     #162                // Field 爷半夜挖开你妈的棺材拿出手机扫描二维码扫你妈身上的尸斑成功解锁一辆共享单车证明你妈在阴间也还是万人骑:Z
+     353: ldc           #164                // String ro.build.version.magic
+     355: invokeinterface #148,  2          // InterfaceMethod kotlin/jvm/functions/Function1.invoke:(Ljava/lang/Object;)Ljava/lang/Object;
+     360: checkcast     #150                // class java/lang/Boolean
+     363: invokevirtual #154                // Method java/lang/Boolean.booleanValue:()Z
+     366: dup
+     367: istore_2
+     368: ifeq          379
+     371: iload_1
+     372: ifne          379
+     375: iconst_1
+     376: goto          380
+     379: iconst_0
+     380: putstatic     #166                // Field 说话不过脑子直接从您屁眼里崩出来:Z
+     383: iload_2
+     384: ifne          415
+     387: iload_1
+     388: ifne          415
+     391: aload_0
+     392: ldc           #168                // String ro.build.version.emui
+     394: invokeinterface #148,  2          // InterfaceMethod kotlin/jvm/functions/Function1.invoke:(Ljava/lang/Object;)Ljava/lang/Object;
+     399: checkcast     #150                // class java/lang/Boolean
+     402: invokevirtual #154                // Method java/lang/Boolean.booleanValue:()Z
+     405: ifeq          411
+     408: goto          415
+     411: iconst_0
+     412: goto          416
+     415: iconst_1
+     416: putstatic     #170                // Field 肏你妈小屄崽子你真没见过黑社会哈肏你妈的敢不敢跟我比划比划肏你妈肏你妈敢不敢比划什么叫做黑手肏你妈的你:Z
+     419: return
+    Exception table:
+       from    to  target type
+         229   232   263   Class java/lang/Exception
+         232   237   255   Class java/lang/Exception
+         239   246   255   Class java/lang/Exception
+         248   255   255   Class java/lang/Exception
+         256   259   263   Class java/lang/Exception
+}

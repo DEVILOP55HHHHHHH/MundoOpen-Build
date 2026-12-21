@@ -1,0 +1,25 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 8.0.2
+
+Name: AndroidManifest.xml
+SHA1-Digest: P90eggFzPbO8/+NwTpGmm3IbZHs=
+
+Name: META-INF/com/android/build/gradle/aar-metadata.properties
+SHA1-Digest: pMwuJahK3v4BvjZ9XSk5KjdWwJM=
+
+Name: R.txt
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: assets/.padding
+SHA1-Digest: KNR0YhzQZRz/gB/AP96nfloyZig=
+
+Name: classes.jar
+SHA1-Digest: TqLDgfKle8xH+YnDxPEUMiqySmo=
+
+Name: jni/arm64-v8a/libxdfw8yegr.so
+SHA1-Digest: cjSOQORURIAzTHdcFimkKbwKTC0=
+
+Name: proguard.txt
+SHA1-Digest: H1WWhCmoJ9YSoBwC3vw29Ft3EDU=
+

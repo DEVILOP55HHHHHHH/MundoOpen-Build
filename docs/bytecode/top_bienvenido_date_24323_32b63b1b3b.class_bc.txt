@@ -1,0 +1,48 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.你傻屄东西吃你妈奶屄水去吧滚你妈的畜生你肏妈的臭屄老子把你妈吊起来吊打她的阴道老子把她妈毛毛虫放到她的阴道里面生出了你这个杂种给老子滚 extends top.bienvenido.date_24323.d2 {
+  public top.bienvenido.date_24323.你傻屄东西吃你妈奶屄水去吧滚你妈的畜生你肏妈的臭屄老子把你妈吊起来吊打她的阴道老子把她妈毛毛虫放到她的阴道里面生出了你这个杂种给老子滚();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method top/bienvenido/date_24323/d2."<init>":()V
+       4: return
+
+  public static final kotlin.Unit 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object[], top.bienvenido.date_24323.b0);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: aaload
+       3: checkcast     #15                 // class android/os/IInterface
+       6: dup
+       7: astore_2
+       8: ifnull        21
+      11: aload_2
+      12: invokeinterface #19,  1           // InterfaceMethod android/os/IInterface.asBinder:()Landroid/os/IBinder;
+      17: astore_2
+      18: goto          23
+      21: aconst_null
+      22: astore_2
+      23: aload_1
+      24: aload_2
+      25: aload_0
+      26: dup
+      27: iconst_1
+      28: aaload
+      29: checkcast     #23                 // class android/accounts/Account
+      32: astore_0
+      33: iconst_2
+      34: aaload
+      35: checkcast     #25                 // class "[Ljava/lang/String;"
+      38: aload_0
+      39: swap
+      40: invokeinterface #30,  4           // InterfaceMethod top/bienvenido/date_24323/b0.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Landroid/os/IBinder;Landroid/accounts/Account;[Ljava/lang/String;)V
+      45: getstatic     #36                 // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+      48: areturn
+
+  public final java.lang.Object 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object, java.lang.reflect.Method, java.lang.Object[]);
+    Code:
+       0: getstatic     #43                 // Field top/bienvenido/date_24323/o3.你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机:Ltop/bienvenido/date_24323/o3;
+       3: aload_3
+       4: invokedynamic #61,  0             // InvokeDynamic #0:invoke:([Ljava/lang/Object;)Lkotlin/jvm/functions/Function1;
+       9: invokevirtual #66                 // Method top/bienvenido/date_24323/j4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+      12: areturn
+}

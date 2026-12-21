@@ -1,0 +1,166 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.你是粪坑里无性繁殖来的一只蛆靠老子施舍的大粪苟活一时你爹因为操你瞎妈装逼不戴套鸡巴当时就切除了你婊子妈太脏了 implements kotlin.jvm.functions.Function2 {
+  public final top.bienvenido.date_24323.u2 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰;
+
+  public final kotlin.jvm.internal.Ref$ObjectRef 要不要把你妈卵子扣出来给你做寿司吃;
+
+  public final top.bienvenido.date_24323.s3 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈;
+
+  public top.bienvenido.date_24323.你是粪坑里无性繁殖来的一只蛆靠老子施舍的大粪苟活一时你爹因为操你瞎妈装逼不戴套鸡巴当时就切除了你婊子妈太脏了(kotlin.jvm.internal.Ref$ObjectRef, top.bienvenido.date_24323.s3);
+    Code:
+       0: aload_0
+       1: dup
+       2: aload_2
+       3: aload_0
+       4: aload_1
+       5: putfield      #19                 // Field 要不要把你妈卵子扣出来给你做寿司吃:Lkotlin/jvm/internal/Ref$ObjectRef;
+       8: putfield      #21                 // Field 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈:Ltop/bienvenido/date_24323/s3;
+      11: invokespecial #24                 // Method java/lang/Object."<init>":()V
+      14: ldc           #26                 // class android/app/servertransaction/LaunchActivityItem
+      16: ldc           #28                 // String mActivityClientController
+      18: invokevirtual #34                 // Method java/lang/Class.getDeclaredField:(Ljava/lang/String;)Ljava/lang/reflect/Field;
+      21: dup
+      22: dup
+      23: astore_1
+      24: iconst_1
+      25: invokevirtual #40                 // Method java/lang/reflect/AccessibleObject.setAccessible:(Z)V
+      28: invokevirtual #46                 // Method java/lang/reflect/Field.getModifiers:()I
+      31: bipush        8
+      33: iand
+      34: ifeq          40
+      37: goto          50
+      40: aload_1
+      41: invokevirtual #50                 // Method java/lang/reflect/Field.getType:()Ljava/lang/Class;
+      44: invokevirtual #54                 // Method java/lang/Class.isPrimitive:()Z
+      47: ifeq          62
+      50: new           #56                 // class top/bienvenido/date_24323/r2
+      53: dup
+      54: astore_2
+      55: aload_1
+      56: invokespecial #59                 // Method top/bienvenido/date_24323/r2."<init>":(Ljava/lang/reflect/Field;)V
+      59: goto          89
+      62: getstatic     #64                 // Field top/bienvenido/date_24323/ca.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Lsun/misc/Unsafe;
+      65: aload_1
+      66: invokevirtual #70                 // Method sun/misc/Unsafe.objectFieldOffset:(Ljava/lang/reflect/Field;)J
+      69: lstore_1
+      70: new           #72                 // class top/bienvenido/date_24323/s2
+      73: dup
+      74: astore_3
+      75: lload_1
+      76: invokespecial #75                 // Method top/bienvenido/date_24323/s2."<init>":(J)V
+      79: aload_3
+      80: astore_2
+      81: goto          89
+      84: pop
+      85: getstatic     #81                 // Field top/bienvenido/date_24323/u2.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/u2;
+      88: astore_2
+      89: aload_0
+      90: aload_2
+      91: putfield      #82                 // Field 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/u2;
+      94: return
+    Exception table:
+       from    to  target type
+          18    21    84   Class java/lang/Exception
+          24    31    84   Class java/lang/Exception
+          40    47    84   Class java/lang/Exception
+          50    53    84   Class java/lang/Exception
+          55    69    84   Class java/lang/Exception
+          70    73    84   Class java/lang/Exception
+          75    79    84   Class java/lang/Exception
+
+  public final java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    Code:
+       0: aload_0
+       1: dup
+       2: dup
+       3: aload_2
+       4: checkcast     #86                 // class android/os/IBinder
+       7: astore_0
+       8: getfield      #19                 // Field 要不要把你妈卵子扣出来给你做寿司吃:Lkotlin/jvm/internal/Ref$ObjectRef;
+      11: astore_2
+      12: getfield      #21                 // Field 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈:Ltop/bienvenido/date_24323/s3;
+      15: dup
+      16: aload_2
+      17: swap
+      18: putfield      #92                 // Field kotlin/jvm/internal/Ref$ObjectRef.element:Ljava/lang/Object;
+      21: aload_1
+      22: aload_0
+      23: invokevirtual #97                 // Method top/bienvenido/date_24323/s3.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Ljava/lang/Object;Landroid/os/IBinder;)V
+      26: getstatic     #103                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+      29: astore_0
+      30: getfield      #82                 // Field 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/u2;
+      33: dup
+      34: astore_2
+      35: aload_1
+      36: invokevirtual #106                // Method top/bienvenido/date_24323/u2.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Ljava/lang/Object;)Ljava/lang/Object;
+      39: dup
+      40: astore_3
+      41: ifnonnull     46
+      44: aload_0
+      45: areturn
+      46: aload_0
+      47: aload_2
+      48: aload_1
+      49: new           #108                // class top/bienvenido/date_24323/d1
+      52: dup
+      53: dup
+      54: dup2
+      55: dup2
+      56: dup2
+      57: aload_3
+      58: getstatic     #113                // Field top/bienvenido/date_24323/u4.要不要把你妈卵子扣出来给你做寿司吃:Ltop/bienvenido/date_24323/n1;
+      61: invokespecial #116                // Method top/bienvenido/date_24323/d1."<init>":(Ljava/lang/Object;Ltop/bienvenido/date_24323/d2;)V
+      64: new           #118                // class top/bienvenido/date_24323/你话这么多怎么不去你妈坟头坐着说
+      67: dup
+      68: astore_0
+      69: invokespecial #119                // Method top/bienvenido/date_24323/你话这么多怎么不去你妈坟头坐着说."<init>":()V
+      72: getfield      #122                // Field top/bienvenido/date_24323/d1.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/n9;
+      75: ldc           #123                // int 463520714
+      77: aload_0
+      78: invokevirtual #128                // Method top/bienvenido/date_24323/n9.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(ILjava/lang/Object;)V
+      81: new           #130                // class top/bienvenido/date_24323/你妈的花内裤挂在树上被猩猩瞻仰被太阳晒的发黄被情夫抚摸被你炫耀
+      84: dup
+      85: astore_0
+      86: invokespecial #131                // Method top/bienvenido/date_24323/你妈的花内裤挂在树上被猩猩瞻仰被太阳晒的发黄被情夫抚摸被你炫耀."<init>":()V
+      89: getfield      #122                // Field top/bienvenido/date_24323/d1.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/n9;
+      92: ldc           #132                // int 1293072352
+      94: aload_0
+      95: invokevirtual #128                // Method top/bienvenido/date_24323/n9.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(ILjava/lang/Object;)V
+      98: getstatic     #137                // Field top/bienvenido/date_24323/你妈飞天炸如夏花般绚烂.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/异想天开肛唇褶皱都给你乐开了;
+     101: astore_0
+     102: getfield      #122                // Field top/bienvenido/date_24323/d1.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/n9;
+     105: ldc           #138                // int -1666360360
+     107: aload_0
+     108: invokevirtual #128                // Method top/bienvenido/date_24323/n9.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(ILjava/lang/Object;)V
+     111: getstatic     #141                // Field top/bienvenido/date_24323/你妈飞天炸如夏花般绚烂.要不要把你妈卵子扣出来给你做寿司吃:Ltop/bienvenido/date_24323/我把他注满水的脑袋揪下来给国足当足球踢国足都嫌臭;
+     114: astore_0
+     115: getfield      #122                // Field top/bienvenido/date_24323/d1.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/n9;
+     118: ldc           #142                // int 1770569149
+     120: aload_0
+     121: invokevirtual #128                // Method top/bienvenido/date_24323/n9.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(ILjava/lang/Object;)V
+     124: new           #144                // class top/bienvenido/date_24323/婆娑在你妈b里弹十面埋伏
+     127: dup
+     128: astore_0
+     129: invokespecial #145                // Method top/bienvenido/date_24323/婆娑在你妈b里弹十面埋伏."<init>":()V
+     132: getfield      #122                // Field top/bienvenido/date_24323/d1.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/n9;
+     135: ldc           #146                // int 1349683719
+     137: aload_0
+     138: invokevirtual #128                // Method top/bienvenido/date_24323/n9.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(ILjava/lang/Object;)V
+     141: new           #148                // class top/bienvenido/date_24323/呕赶紧的把你妈从坟头草五丈高的坟里刨出来用你妈长蛆的骨灰堵住你那张臭嘴
+     144: dup
+     145: astore_0
+     146: invokespecial #149                // Method top/bienvenido/date_24323/呕赶紧的把你妈从坟头草五丈高的坟里刨出来用你妈长蛆的骨灰堵住你那张臭嘴."<init>":()V
+     149: getfield      #122                // Field top/bienvenido/date_24323/d1.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/n9;
+     152: ldc           #150                // int 1985825802
+     154: aload_0
+     155: invokevirtual #128                // Method top/bienvenido/date_24323/n9.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(ILjava/lang/Object;)V
+     158: getstatic     #155                // Field top/bienvenido/date_24323/z6.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/z6;
+     161: astore_0
+     162: getfield      #122                // Field top/bienvenido/date_24323/d1.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Ltop/bienvenido/date_24323/n9;
+     165: ldc           #156                // int -1111243300
+     167: aload_0
+     168: invokevirtual #128                // Method top/bienvenido/date_24323/n9.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(ILjava/lang/Object;)V
+     171: getfield      #159                // Field top/bienvenido/date_24323/d1.你爹我一顿暴打揍的你瞎妈的子宫打成稀巴烂浆糊然后把你蠢妈的肠子都拉出来做成美味可口的香肠大发慈悲喂给路边的那些流浪汉吃:Ljava/lang/Object;
+     174: invokevirtual #162                // Method top/bienvenido/date_24323/u2.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Ljava/lang/Object;Ljava/lang/Object;)V
+     177: areturn
+}

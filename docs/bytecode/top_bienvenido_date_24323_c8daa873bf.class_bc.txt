@@ -1,0 +1,84 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰 {
+  public android.accounts.Account 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰;
+
+  public java.lang.String 要不要把你妈卵子扣出来给你做寿司吃;
+
+  public final top.bienvenido.date_24323.你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈;
+
+  public final top.bienvenido.date_24323.你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八 你爹我一顿暴打揍的你瞎妈的子宫打成稀巴烂浆糊然后把你蠢妈的肠子都拉出来做成美味可口的香肠大发慈悲喂给路边的那些流浪汉吃;
+
+  public long 你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机;
+
+  public top.bienvenido.date_24323.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(android.accounts.Account);
+    Code:
+       0: aload_0
+       1: dup
+       2: dup2
+       3: invokespecial #21                 // Method java/lang/Object."<init>":()V
+       6: aload_1
+       7: putfield      #23                 // Field 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Landroid/accounts/Account;
+      10: new           #25                 // class top/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八
+      13: dup
+      14: astore_0
+      15: iconst_0
+      16: invokespecial #28                 // Method top/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八."<init>":(I)V
+      19: aload_0
+      20: putfield      #30                 // Field 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈:Ltop/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八;
+      23: new           #25                 // class top/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八
+      26: dup
+      27: astore_0
+      28: iconst_0
+      29: invokespecial #28                 // Method top/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八."<init>":(I)V
+      32: aload_0
+      33: putfield      #32                 // Field 你爹我一顿暴打揍的你瞎妈的子宫打成稀巴烂浆糊然后把你蠢妈的肠子都拉出来做成美味可口的香肠大发慈悲喂给路边的那些流浪汉吃:Ltop/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八;
+      36: return
+
+  public top.bienvenido.date_24323.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(android.os.Parcel);
+    Code:
+       0: aload_1
+       1: ldc           #35                 // class android/accounts/Account
+       3: invokevirtual #41                 // Method java/lang/Class.getClassLoader:()Ljava/lang/ClassLoader;
+       6: invokevirtual #47                 // Method android/os/Parcel.readParcelable:(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
+       9: checkcast     #35                 // class android/accounts/Account
+      12: dup
+      13: astore_2
+      14: ifnonnull     26
+      17: new           #35                 // class android/accounts/Account
+      20: dup
+      21: astore_2
+      22: aload_1
+      23: invokespecial #49                 // Method android/accounts/Account."<init>":(Landroid/os/Parcel;)V
+      26: aload_1
+      27: aload_0
+      28: aload_1
+      29: aload_0
+      30: aload_2
+      31: invokespecial #51                 // Method "<init>":(Landroid/accounts/Account;)V
+      34: invokevirtual #55                 // Method android/os/Parcel.readString:()Ljava/lang/String;
+      37: putfield      #57                 // Field 要不要把你妈卵子扣出来给你做寿司吃:Ljava/lang/String;
+      40: invokevirtual #61                 // Method android/os/Parcel.readSerializable:()Ljava/io/Serializable;
+      43: checkcast     #63                 // class java/util/Map
+      46: dup
+      47: astore_2
+      48: ifnull        59
+      51: aload_0
+      52: getfield      #30                 // Field 我要送你妈一朵花哈哈哈开玩笑的我哪来的花你哪来的妈:Ltop/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八;
+      55: aload_2
+      56: invokevirtual #69                 // Method java/util/AbstractMap.putAll:(Ljava/util/Map;)V
+      59: aload_1
+      60: invokevirtual #61                 // Method android/os/Parcel.readSerializable:()Ljava/io/Serializable;
+      63: checkcast     #63                 // class java/util/Map
+      66: dup
+      67: astore_2
+      68: ifnull        79
+      71: aload_0
+      72: getfield      #32                 // Field 你爹我一顿暴打揍的你瞎妈的子宫打成稀巴烂浆糊然后把你蠢妈的肠子都拉出来做成美味可口的香肠大发慈悲喂给路边的那些流浪汉吃:Ltop/bienvenido/date_24323/你脖子上顶的是肿瘤你一日三餐是犬类排泄物你的长相就是撒旦的吊宁说的每一句话都是母狗发情宁的存在简直就是麦克斯韦方程组的瑕疵宁的母亲就是一只鸡宁的生殖器堪比阿米巴原虫宁的一举一动都像个王八;
+      75: aload_2
+      76: invokevirtual #69                 // Method java/util/AbstractMap.putAll:(Ljava/util/Map;)V
+      79: aload_0
+      80: aload_1
+      81: invokevirtual #73                 // Method android/os/Parcel.readLong:()J
+      84: putfield      #75                 // Field 你妈今晚去偷电线杆子你爸去找电箱之后结合疯狂爆电让后在拿电线杆子ziwei完事还要去加油站在自己piyan和逼里灌油拿着打火机狂撩自己把自己变成内燃机:J
+      87: return
+}

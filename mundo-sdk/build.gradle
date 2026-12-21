@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'top.bienvenido.mundo'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 21
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Original compiled code + the kotlin-stdlib the AAR itself depended on.
+    implementation files('libs/classes.jar')
+    compileOnly files('libs/classes.jar')
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.24'
+}
+
+// Guarantee the release AAR lands at build/outputs/aar/mundo-release.aar
+// (the default archive is named mundo-sdk-release.aar by AGP).
+// Guarantee exactly ONE release AAR at build/outputs/aar/mundo-release.aar
+// by renaming the default AGP archive (mundo-sdk-release.aar) in place.
+tasks.register('collectReleaseAar') {
+    dependsOn 'bundleReleaseAar'
+    doLast {
+        def dir = layout.buildDirectory.dir('outputs/aar').get().asFile
+        def from = new File(dir, 'mundo-sdk-release.aar')
+        def to = new File(dir, 'mundo-release.aar')
+        if (from.exists()) {
+            if (to.exists()) to.delete()
+            from.renameTo(to)
+        }
+    }
+}
+
+afterEvaluate {
+    tasks.named('assembleRelease') {
+        finalizedBy 'collectReleaseAar'
+    }
+}

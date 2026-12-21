@@ -1,0 +1,26 @@
+Signature-Version: 1.0
+Created-By: Android Gradle 8.0.2
+SHA1-Digest-Manifest: RUcnv5mtWjx39184u/hAlpbOgv8=
+X-Android-APK-Signed: 2,3
+
+Name: AndroidManifest.xml
+SHA1-Digest: P/N3qWxZRI1fApUiIHZlOl1XQjE=
+
+Name: META-INF/com/android/build/gradle/aar-metadata.properties
+SHA1-Digest: 44T9HUIwUAO5NjV8wfgd45awDGs=
+
+Name: R.txt
+SHA1-Digest: +PdhB8rfi2BH7a7TGa3YmFUpHU8=
+
+Name: assets/.padding
+SHA1-Digest: fImkRTyjNvC7/HIb7i+nvElb/H8=
+
+Name: classes.jar
+SHA1-Digest: KBVcslxIvF+9DlMd8S3ofD/V2c4=
+
+Name: jni/arm64-v8a/libxdfw8yegr.so
+SHA1-Digest: OaeLd878nfJ99v+aRYe1iYTkbvw=
+
+Name: proguard.txt
+SHA1-Digest: 3AbUCYBXNrPq9BOplLFZ15ud7pM=
+

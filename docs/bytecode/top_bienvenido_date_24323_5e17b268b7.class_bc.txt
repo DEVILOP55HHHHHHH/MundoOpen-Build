@@ -1,0 +1,40 @@
+Compiled from "r8-map-id-f2ae229f7a1aaaead6edd0cf03efc49ca83326987c451251376a78a6dd420e49"
+public final class top.bienvenido.date_24323.我一脚把你这个狗杂种踢进东非大裂谷你还在半空转了三百个圈最后你嫌东非大裂谷没有你妈的臭逼深重新躲回了你婊子妈的子宫你在你妈和野狗交配的时候钻出来吓得野狗用他的下体直接扎爆了你的脓包脸 extends top.bienvenido.mundo.blockade.sm.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰 {
+  public top.bienvenido.date_24323.我一脚把你这个狗杂种踢进东非大裂谷你还在半空转了三百个圈最后你嫌东非大裂谷没有你妈的臭逼深重新躲回了你婊子妈的子宫你在你妈和野狗交配的时候钻出来吓得野狗用他的下体直接扎爆了你的脓包脸();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method top/bienvenido/mundo/blockade/sm/狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰."<init>":()V
+       4: return
+
+  public final java.lang.Object 狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰(java.lang.Object, java.lang.reflect.Method, java.lang.Object[]);
+    Code:
+       0: getstatic     #18                 // Field top/bienvenido/date_24323/f4.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:Z
+       3: ifeq          35
+       6: aload_3
+       7: iconst_0
+       8: aaload
+       9: dup
+      10: astore        4
+      12: ifnull        35
+      15: aload         4
+      17: invokevirtual #24                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      20: invokevirtual #30                 // Method java/lang/Class.isArray:()Z
+      23: ifeq          35
+      26: aload         4
+      28: invokestatic  #36                 // Method java/lang/reflect/Array.getLength:(Ljava/lang/Object;)I
+      31: newarray       int
+      33: areturn
+      34: pop
+      35: aload_0
+      36: aload_1
+      37: aload_2
+      38: aload_3
+      39: invokespecial #40                 // Method top/bienvenido/mundo/blockade/sm/狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰.狂犬疫苗忘了给你妈打不好意思让它到处咬人才会生出你这种上缺脑子下缺逼火葬场都不收的烂骨灰:(Ljava/lang/Object;Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/Object;
+      42: areturn
+    Exception table:
+       from    to  target type
+           0     3    34   Class java/lang/Exception
+           6     9    34   Class java/lang/Exception
+          15    23    34   Class java/lang/Exception
+          26    33    34   Class java/lang/Exception
+}
