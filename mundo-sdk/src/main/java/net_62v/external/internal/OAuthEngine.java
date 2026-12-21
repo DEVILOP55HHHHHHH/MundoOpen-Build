@@ -60,7 +60,12 @@ public final class OAuthEngine {
                 config.clientId, config.clientSecret, scope);
         OAuthPrefs.savePending(context, provider, pending);
 
-        String challenge = pkceChallenge(verifier);
+        final String challenge;
+        try {
+            challenge = pkceChallenge(verifier);
+        } catch (Exception e) {
+            throw new IllegalStateException("SHA-256 is required for OAuth PKCE", e);
+        }
         StringBuilder url;
         if (provider == Provider.GOOGLE) {
             url = new StringBuilder(GOOGLE_AUTH)
