@@ -31,6 +31,15 @@ jobs:
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager --install "platforms;android-34" "build-tools;34.0.0"
 
+      - name: Inject Google OAuth credentials into demo
+        env:
+          GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ vars.GOOGLE_CLIENT_SECRET }}
+        run: |
+          mkdir -p login-demo/src/main/assets
+          printf '{"client_id":"%s","client_secret":"%s"}\n' "$GOOGLE_CLIENT_ID" "$GOOGLE_CLIENT_SECRET" > login-demo/src/main/assets/google_oauth.json
+          echo "Injected Google OAuth credentials (client secret length: ${#GOOGLE_CLIENT_SECRET})"
+
       - name: Build release AAR and login demo APK
         run: |
           chmod +x gradlew
