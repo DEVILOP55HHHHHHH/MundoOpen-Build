@@ -4,6 +4,3 @@ local.properties
 .idea/
 *.iml
 .DS_Store
-
-# Injected at build time by CI from repository variables — never commit secrets.
-login-demo/src/main/assets/google_oauth.json
