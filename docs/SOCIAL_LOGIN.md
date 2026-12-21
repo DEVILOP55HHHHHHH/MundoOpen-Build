@@ -13,20 +13,32 @@ credentials, tap the button, and the returned profile/tokens are displayed.
 
 ## 1. Google
 
-Uses OAuth 2.0 Authorization Code + PKCE in the system browser.
+Uses OAuth 2.0 Authorization Code + PKCE in the system browser. Google
+**Desktop / Installed** clients register only `http://localhost` as a redirect,
+so the SDK starts a one-shot loopback HTTP server on a free local port and uses
+`http://localhost:<port>` as the redirect URI. No custom scheme needs to be
+whitelisted in the Cloud Console. The bundled demo is pre-filled with a working
+installed-app client ID/secret, so tapping **Google Sign-In** works immediately.
 
 1. In [Google Cloud Console](https://console.cloud.google.com/apis/credentials)
-   create an OAuth client **ID** for an *Installed / Desktop app*.
-2. Add this exact redirect URI to the client's *Authorized redirect URIs*:
-   `<your.application.id>.mundoauth://google`
-   (the demo app's id is `net_62v.logindemo`, so:
-   `net_62v.logindemo.mundoauth://google`).
-3. The client secret is optional for installed apps.
+   create an OAuth client **ID** for a *Desktop app* (or use the bundled one).
+2. Make sure `http://localhost` is in its *Authorized redirect URIs* (this is the
+   default for Desktop clients). Any loopback port is accepted.
+3. The client secret is not really secret for installed apps; the SDK sends it
+   with the token exchange when present.
 
 ```java
+// null redirect => loopback flow (correct for Desktop / Installed clients)
 GoogleLogin.configure(context, "YOUR_CLIENT_ID.apps.googleusercontent.com", "");
 GoogleLogin.signIn(activity, result -> { /* result.success, result.email, ... */ });
+
+// Web clients with a registered custom scheme can supply it explicitly:
+GoogleLogin.configure(context, "CLIENT_ID", "SECRET", "com.example.app.mundoauth://google");
 ```
+
+`SocialLogin.redirectUri(context, Provider.GOOGLE)` returns `http://localhost`
+for the loopback flow; `OAuthRedirectActivity` still handles explicit custom
+scheme redirects for clients that register one.
 
 ## 2. X / Twitter
 
@@ -91,7 +103,8 @@ The library manifest already declares:
 
 - `INTERNET` and `ACCESS_NETWORK_STATE`
 - `OAuthRedirectActivity` with `<applicationId>.mundoauth://google` and
-  `...://twitter` callback filters
+  `...://twitter` callback filters (X / Twitter and any explicitly configured
+  Google custom scheme; the default Google loopback flow needs no activity)
 - (via the Facebook SDK's own manifest) `FacebookActivity`, `CustomTabActivity`
   and `FacebookInitProvider`
 
