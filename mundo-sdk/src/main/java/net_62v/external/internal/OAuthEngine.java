@@ -17,6 +17,10 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
+import java.net.InetAddress;
+import java.net.ServerSocket;
+import java.net.Socket;
+import java.net.SocketTimeoutException;
 import java.net.URL;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
@@ -35,16 +39,26 @@ public final class OAuthEngine {
     private static final String X_TOKEN = "https://api.x.com/2/oauth2/token";
     private static final String X_USERINFO = "https://api.x.com/2/users/me?user.fields=name,username,profile_image_url";
 
+    /** Registered redirect for Google "Desktop / Installed" OAuth clients. */
+    private static final String LOCALHOST_REDIRECT = "http://localhost";
+    /** How long the one-shot loopback server waits for the browser callback. */
+    private static final int LOOPBACK_TIMEOUT_MS = 5 * 60 * 1000;
+
     private static final ExecutorService IO = Executors.newSingleThreadExecutor();
     private static final SecureRandom RANDOM = new SecureRandom();
 
     private OAuthEngine() {
     }
 
-    /** Default redirect URI used by the callback activity declared in our manifest. */
+    /**
+     * Default redirect URI. Google "Desktop / Installed" clients only register
+     * {@code http://localhost}, so their flow is completed by a local loopback
+     * HTTP server (see {@link #startLoopbackServer}). X / Twitter keeps the
+     * custom scheme declared by the library manifest.
+     */
     public static String defaultRedirectUri(Context context, Provider provider) {
-        String host = provider == Provider.TWITTER ? "twitter"
-                : (provider == Provider.FACEBOOK ? "facebook" : "google");
+        if (provider == Provider.GOOGLE) return LOCALHOST_REDIRECT;
+        String host = provider == Provider.TWITTER ? "twitter" : "facebook";
         return context.getPackageName() + ".mundoauth://" + host;
     }
 
@@ -54,6 +68,10 @@ public final class OAuthEngine {
         String verifier = randomUrlSafe(32);
         String redirect = TextUtils.isEmpty(config.redirectUri)
                 ? defaultRedirectUri(context, provider) : config.redirectUri;
+        if (provider == Provider.GOOGLE && isLoopbackRedirect(redirect)) {
+            // Bind the port before the browser is launched so no callback is lost.
+            redirect = startLoopbackServer(context, provider);
+        }
         String scope = TextUtils.isEmpty(config.scope) ? provider.defaultScope : config.scope;
 
         OAuthPrefs.Pending pending = new OAuthPrefs.Pending(provider, state, verifier, redirect,
@@ -89,6 +107,119 @@ public final class OAuthEngine {
                     .append("&code_challenge_method=S256");
         }
         return url.toString();
+    }
+
+    /** True for the loopback redirect URIs used by installed/desktop OAuth clients. */
+    private static boolean isLoopbackRedirect(String redirect) {
+        if (TextUtils.isEmpty(redirect)) return false;
+        String r = redirect.toLowerCase(java.util.Locale.US);
+        return r.equals(LOCALHOST_REDIRECT) || r.startsWith(LOCALHOST_REDIRECT + ":")
+                || r.equals("http://127.0.0.1") || r.startsWith("http://127.0.0.1:");
+    }
+
+    /**
+     * Starts a one-shot HTTP server bound to 127.0.0.1 on a free port and returns
+     * the redirect URI to put in the authorization request. When Google redirects
+     * the browser back to it, the query string is forwarded to
+     * {@link #complete(Context, Uri)} — the same state/code validation and token
+     * exchange path used by the custom-scheme callback activity.
+     */
+    private static String startLoopbackServer(final Context context, final Provider provider) {
+        final ServerSocket server;
+        try {
+            server = new ServerSocket(0, 1, InetAddress.getByName("127.0.0.1"));
+            server.setSoTimeout(LOOPBACK_TIMEOUT_MS);
+        } catch (Exception e) {
+            throw new IllegalStateException("Cannot start OAuth loopback listener", e);
+        }
+        final int port = server.getLocalPort();
+        Thread t = new Thread(new Runnable() {
+            @Override
+            public void run() {
+                serveLoopback(server, context, provider, port);
+            }
+        }, "mundo-oauth-loopback");
+        t.setDaemon(true);
+        t.start();
+        return LOCALHOST_REDIRECT + ":" + port;
+    }
+
+    private static void serveLoopback(ServerSocket server, Context context,
+                                      Provider provider, int port) {
+        try {
+            while (true) {
+                Socket socket = server.accept();
+                String requestLine;
+                try {
+                    BufferedReader reader = new BufferedReader(new InputStreamReader(
+                            socket.getInputStream(), StandardCharsets.US_ASCII));
+                    requestLine = reader.readLine();
+                } catch (Exception e) {
+                    requestLine = null;
+                }
+                String target = "";
+                if (requestLine != null) {
+                    String[] parts = requestLine.split(" ");
+                    if (parts.length >= 2) target = parts[1];
+                }
+                int q = target.indexOf('?');
+                String query = q >= 0 ? target.substring(q + 1) : "";
+                if (!query.contains("code=") && !query.contains("error=")) {
+                    sendHtml(socket, "<html><body><h3>Waiting for sign-in...</h3></body></html>");
+                    close(socket);
+                    continue;
+                }
+                // Answer the browser first; the token exchange may take a while.
+                sendHtml(socket, "<html><body><h2>Sign-in complete.</h2>"
+                        + "<p>You can close this window and return to the app.</p></body></html>");
+                close(socket);
+                complete(context, Uri.parse(LOCALHOST_REDIRECT + ":" + port + "/?" + query));
+                return;
+            }
+        } catch (SocketTimeoutException e) {
+            OAuthPrefs.clearPending(context, provider);
+            SocialLogin.deliver(context, provider, Result.error(provider,
+                    "Google sign-in timed out. Please try again."));
+        } catch (Exception e) {
+            OAuthPrefs.clearPending(context, provider);
+            SocialLogin.deliver(context, provider, Result.error(provider,
+                    "Local callback error: " + (e.getMessage() == null ? e.toString() : e.getMessage())));
+        } finally {
+            close(server);
+        }
+    }
+
+    private static void sendHtml(Socket socket, String html) {
+        try {
+            byte[] body = html.getBytes(StandardCharsets.UTF_8);
+            OutputStream out = socket.getOutputStream();
+            out.write(("HTTP/1.1 200 OK\r\n"
+                    + "Content-Type: text/html; charset=utf-8\r\n"
+                    + "Cache-Control: no-store\r\n"
+                    + "Content-Length: " + body.length + "\r\n"
+                    + "Connection: close\r\n\r\n").getBytes(StandardCharsets.US_ASCII));
+            out.write(body);
+            out.flush();
+        } catch (Exception ignored) {
+        }
+    }
+
+    private static void close(Socket socket) {
+        if (socket != null) {
+            try {
+                socket.close();
+            } catch (Exception ignored) {
+            }
+        }
+    }
+
+    private static void close(ServerSocket server) {
+        if (server != null) {
+            try {
+                server.close();
+            } catch (Exception ignored) {
+            }
+        }
     }
 
     /** Handles the browser redirect: validates state, exchanges code, loads profile. */
