@@ -15,6 +15,10 @@ import net_62v.external.TwitterLogin;
 /** Small harness to verify all three OAuth flows end-to-end on a device. */
 public class MainActivity extends Activity implements SocialLogin.Callback {
 
+    // Google "Desktop / Installed" credentials are injected into assets at build
+    // time (assets/google_oauth.json) so they never enter source control.
+    private static final String GOOGLE_CREDENTIALS_ASSET = "google_oauth.json";
+
     private EditText googleId;
     private EditText googleSecret;
     private EditText twitterId;
@@ -41,6 +45,9 @@ public class MainActivity extends Activity implements SocialLogin.Callback {
             googleId.setText(g.clientId);
             googleSecret.setText(g.clientSecret);
         }
+        // Pre-fill the installed-app credential bundled at build time so the
+        // Google button works out of the box; fields stay editable.
+        applyBundledGoogleCredentials();
         SocialLogin.Config t = SocialLogin.getConfig(this, SocialLogin.Provider.TWITTER);
         if (t != null) {
             twitterId.setText(t.clientId);
@@ -104,6 +111,23 @@ public class MainActivity extends Activity implements SocialLogin.Callback {
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         FacebookLogin.onActivityResult(requestCode, resultCode, data);
+    }
+
+    /** Reads client id/secret from the build-time asset when it exists. */
+    private void applyBundledGoogleCredentials() {
+        try {
+            java.io.InputStream in = getAssets().open(GOOGLE_CREDENTIALS_ASSET);
+            java.util.Scanner scanner = new java.util.Scanner(in, "UTF-8");
+            String json = scanner.hasNext() ? scanner.next() : "";
+            scanner.close();
+            org.json.JSONObject o = new org.json.JSONObject(json);
+            String id = o.optString("client_id", "");
+            String secret = o.optString("client_secret", "");
+            if (!id.isEmpty() && text(googleId).isEmpty()) googleId.setText(id);
+            if (!secret.isEmpty() && text(googleSecret).isEmpty()) googleSecret.setText(secret);
+        } catch (Exception ignored) {
+            // No bundled credential: the fields remain empty/editable.
+        }
     }
 
     private static String text(EditText e) {
